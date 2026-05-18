@@ -56,7 +56,7 @@ if __name__ == "__main__":
 
     # 构造初始状态
     initial_state = {
-        "messages": [HumanMessage("你好")],
+        "messages": [HumanMessage("你好，我是人类节点")],
         "extra_field": 0
     }
 
